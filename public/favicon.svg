@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="vxBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1b2e" />
+      <stop offset="100%" stop-color="#07111e" />
+    </linearGradient>
+    <linearGradient id="vxDark" x1="10" y1="12" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d4e0ef" />
+      <stop offset="45%" stop-color="#6c7e98" />
+      <stop offset="100%" stop-color="#223759" />
+    </linearGradient>
+    <linearGradient id="vxCyan" x1="8" y1="50" x2="54" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05a9d6" />
+      <stop offset="55%" stop-color="#17d5f5" />
+      <stop offset="100%" stop-color="#5ff0ff" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#vxBg)" />
+  <g transform="translate(0 6)">
+    <path d="M13 8 C23 17, 36 30, 52 45 C46 47, 40 46, 35 42 C25 32, 16 20, 11 10 Z" fill="url(#vxDark)" />
+    <path d="M47 7 C38 11, 27 21, 16 33 C11 38, 12 43, 18 43 C23 43, 28 39, 34 34 C28 42, 19 49, 11 47 C4 45, 5 36, 12 29 C22 18, 35 8, 49 5 C53 4, 54 9, 49 14 C44 19, 37 25, 31 30 C37 23, 45 14, 47 7 Z" fill="url(#vxCyan)" />
+  </g>
+</svg>
